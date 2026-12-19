@@ -1,0 +1,8 @@
+# Force LF everywhere: reproduce.py compares generated files byte for byte with the committed ones.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.bin binary
+*.ttf binary
+*.woff2 binary
+*.zip binary

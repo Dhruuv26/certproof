@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KVIT Issuer</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="shell">
+    <nav class="rail" aria-label="Sections">
+      <p class="brand">KVIT<br>Issuer</p>
+      <ul>
+        <li><button type="button" data-view="batches">Batches</button></li>
+        <li><button type="button" data-view="keys">Keys</button></li>
+        <li><button type="button" data-view="revocations">Revocations</button></li>
+      </ul>
+      <p class="rail-foot" id="college"></p>
+    </nav>
+    <main id="main" tabindex="-1"><p class="lede">Loading…</p></main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

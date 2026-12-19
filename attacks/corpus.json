@@ -1,0 +1,998 @@
+{
+ "files": {
+  "keys_v1": {
+   "type": "env",
+   "data": {
+    "body": "{\"college\":\"Kaveri Valley Institute of Technology\",\"degrees\":{\"1\":\"Bachelor of Technology\"},\"depts\":{\"1\":\"Computer Science and Engineering\",\"2\":\"Electronics and Communication Engineering\"},\"issued_at\":1735689600,\"keys\":[{\"key_id\":1,\"pub\":\"4721b5b632272e65a68dda7ac25b4185f8b01916db185c14287db92e2b770fae\",\"status\":\"active\",\"valid_from\":1704067200,\"valid_until\":1893456000}],\"seq\":1,\"v\":1}",
+    "sig": "0e9bcf8a0c0d9bef7f78a35d3ff932e16eb595d018f67b65639c54060bd0b8af5746bd5635a1547293112b3343cfdf8caf2fc9dff54be0d8bfc57bb88d3b0300"
+   }
+  },
+  "keys_v2": {
+   "type": "env",
+   "data": {
+    "body": "{\"college\":\"Kaveri Valley Institute of Technology\",\"degrees\":{\"1\":\"Bachelor of Technology\"},\"depts\":{\"1\":\"Computer Science and Engineering\",\"2\":\"Electronics and Communication Engineering\"},\"issued_at\":1782864000,\"keys\":[{\"key_id\":1,\"pub\":\"4721b5b632272e65a68dda7ac25b4185f8b01916db185c14287db92e2b770fae\",\"status\":\"retired\",\"valid_from\":1704067200,\"valid_until\":1782777600},{\"key_id\":2,\"pub\":\"55154f42065ea5a1bea05463826be2684eb92df92c100027aabaae57ca554207\",\"status\":\"active\",\"valid_from\":1782864000,\"valid_until\":1956528000}],\"seq\":2,\"v\":1}",
+    "sig": "a8ac42014de969c04a94e173786e8bd493dd378eb8c4da81eadc4a0000ab1a8d80276ba4ee009f7aa5ee61de819122dcdd70a964a167935aeb57e5780915c50d"
+   }
+  },
+  "keys_v3": {
+   "type": "env",
+   "data": {
+    "body": "{\"college\":\"Kaveri Valley Institute of Technology\",\"degrees\":{\"1\":\"Bachelor of Technology\"},\"depts\":{\"1\":\"Computer Science and Engineering\",\"2\":\"Electronics and Communication Engineering\"},\"issued_at\":1793491200,\"keys\":[{\"key_id\":1,\"pinned_roots\":[{\"batch_id\":1,\"root\":\"8087543187785d5ddef37eada928c34b\"}],\"pub\":\"4721b5b632272e65a68dda7ac25b4185f8b01916db185c14287db92e2b770fae\",\"status\":\"compromised\",\"valid_from\":1704067200,\"valid_until\":1782777600},{\"key_id\":2,\"pub\":\"55154f42065ea5a1bea05463826be2684eb92df92c100027aabaae57ca554207\",\"status\":\"active\",\"valid_from\":1782864000,\"valid_until\":1956528000}],\"seq\":3,\"v\":1}",
+    "sig": "ccf9a4de227bf69d69bef283e81fd4ccc282b415209f6fd1688610b38b44ef90a449d88ee3120ccb5aad6e5aaf983919c69183d309217fdf88f7471b1ab5d908"
+   }
+  },
+  "keys_forged": {
+   "type": "env",
+   "data": {
+    "body": "{\"college\":\"Kaveri Valley Institute of Technology\",\"degrees\":{\"1\":\"Bachelor of Technology\"},\"depts\":{\"1\":\"Computer Science and Engineering\",\"2\":\"Electronics and Communication Engineering\"},\"issued_at\":1793577600,\"keys\":[{\"key_id\":1,\"pub\":\"4721b5b632272e65a68dda7ac25b4185f8b01916db185c14287db92e2b770fae\",\"status\":\"active\",\"valid_from\":1704067200,\"valid_until\":1893456000}],\"seq\":9,\"v\":1}",
+    "sig": "40069e1c077e055498553a29fe11728a6235270272eee542f560b3362dec5b9ee288fd77a1a551d9b2b6ef2fce5260b2adbf7988f14aa6541b1ddf6cab23fb0d"
+   }
+  },
+  "keys_v2_conflict": {
+   "type": "env",
+   "data": {
+    "body": "{\"college\":\"Kaveri Valley Institute (renamed)\",\"degrees\":{\"1\":\"Bachelor of Technology\"},\"depts\":{\"1\":\"Computer Science and Engineering\",\"2\":\"Electronics and Communication Engineering\"},\"issued_at\":1782864000,\"keys\":[{\"key_id\":1,\"pub\":\"4721b5b632272e65a68dda7ac25b4185f8b01916db185c14287db92e2b770fae\",\"status\":\"retired\",\"valid_from\":1704067200,\"valid_until\":1782777600},{\"key_id\":2,\"pub\":\"55154f42065ea5a1bea05463826be2684eb92df92c100027aabaae57ca554207\",\"status\":\"active\",\"valid_from\":1782864000,\"valid_until\":1956528000}],\"seq\":2,\"v\":1}",
+    "sig": "6a55b55a12f5144ed48cd0c3ed6a1da2188f3ce3c3aac82a0d28a1b07ccc3488f67c00bed612d9708a21ce63a1434a18a3974ef8ed373bdd7a17ceade302e00d"
+   }
+  },
+  "keys_v2_tampered": {
+   "type": "env",
+   "data": {
+    "body": "{\"college\":\"Kaveri Valley Institute of Technology\",\"degrees\":{\"1\":\"Bachelor of Technology\"},\"depts\":{\"1\":\"Computer Science and Engineering\",\"2\":\"Electronics and Communication Engineering\"},\"issued_at\":1782864000,\"keys\":[{\"key_id\":1,\"pub\":\"4721b5b632272e65a68dda7ac25b4185f8b01916db185c14287db92e2b770fae\",\"status\":\"retired\",\"valid_from\":1704067200,\"valid_until\":1782777600},{\"key_id\":2,\"pub\":\"55154f42065ea5a1bea05463826be2684eb92df92c100027aabaae57ca554207\",\"status\":\"active\",\"valid_from\":1782864000,\"valid_until\":1956528000}],\"seq\":9,\"v\":1}",
+    "sig": "a8ac42014de969c04a94e173786e8bd493dd378eb8c4da81eadc4a0000ab1a8d80276ba4ee009f7aa5ee61de819122dcdd70a964a167935aeb57e5780915c50d"
+   }
+  },
+  "batch_b1": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":1,\"issued_at\":1748736000,\"key_id\":1,\"leaf_count\":20,\"root\":\"8087543187785d5ddef37eada928c34b\",\"v\":1}",
+    "sig": "1088a309abd178feca4755892c8a97850b8c471b6af2ba376a68699c460616ee97a9f7640f81997f8520e6703ff5be3b1b0807e61204ba807c4aa380eefaf70e"
+   }
+  },
+  "batch_b2": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":2,\"issued_at\":1784073600,\"key_id\":2,\"leaf_count\":20,\"root\":\"fff47a44a82d4c9c3abc5ad4ac2fb323\",\"v\":1}",
+    "sig": "1edad336b7c8a7faa4985b1c60d9079c75989c51353b3344d5f06b9ce33f9d1fd1cb61454f0eed15312f12ace9346b6062d6429b3549fce4b32bf530f5460d0d"
+   }
+  },
+  "batch_b5": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":5,\"issued_at\":1784160000,\"key_id\":2,\"leaf_count\":10,\"root\":\"8247988a66f3564e47827afef00d1763\",\"v\":1}",
+    "sig": "05649ef2f7f6479d68651f911024c4b44fcd3b4ff607b19cbad19d141cc04d7b4fe4fef0e37140aff7e3982306d7eab7de91c6b4a69f8fd0c8ccf06a64b78e03"
+   }
+  },
+  "batch_b9": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":9,\"issued_at\":1764547200,\"key_id\":1,\"leaf_count\":4,\"root\":\"bc332ff2bdee611d7516654dba6d7bd4\",\"v\":1}",
+    "sig": "8f3a84791bb0508cbd3dd5c74dc8b3ac1182d12df327d8b8b6f73a32b9c9a94ff7db69acdc9a542f83025262b714203d0f2a7295fb248939b40e06df8b84730f"
+   }
+  },
+  "batch_b1_alt": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":1,\"issued_at\":1748822400,\"key_id\":1,\"leaf_count\":20,\"root\":\"09090909090909090909090909090909\",\"v\":1}",
+    "sig": "0e6c2d2ac037d213d1c4fb387295108a2dc05620880bd6f5362533bb1c04299896f74dc7063a58e274099c38c281a4cd3e5940524dbad1f8c2b987cf63df740a"
+   }
+  },
+  "batch_late": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":10,\"issued_at\":1785542400,\"key_id\":1,\"leaf_count\":3,\"root\":\"07070707070707070707070707070707\",\"v\":1}",
+    "sig": "0784ac8248c64d8537f6b765c8a9f33558c916f85a764a1e0ea74d5d4f7772d1f41574aa8b100b8d85dcff48b3fef3cceeefa3fed177f1f65b6d0a20ada56301"
+   }
+  },
+  "batch_wrongkey": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":11,\"issued_at\":1785542400,\"key_id\":2,\"leaf_count\":3,\"root\":\"05050505050505050505050505050505\",\"v\":1}",
+    "sig": "a714072fd910a3a109f47ce7bad0d24e30f58634773f748f835a3d150547c4fb15d4968f5681698598b95ed40b3f71d2fa6ee3c242bdead0e0abc9a1e591c40b"
+   }
+  },
+  "batch_b5_draft": {
+   "type": "env",
+   "data": {
+    "body": "{\"batch_id\":5,\"issued_at\":1783641600,\"key_id\":2,\"leaf_count\":10,\"root\":\"46fcb2cf04581cd3e073b8b6ab92f789\",\"v\":1}",
+    "sig": "7df893338e05823c6b7ee741f1c800155c56e8d27e964a06dad607b1e55d42e6448b3a583de4d7b0a183bb72a494c550c291a41d63175943d6d370e5e15d7e0e"
+   }
+  },
+  "rev_r1": {
+   "type": "bin",
+   "hex": "0100000002000000016a961580010001010001e0207aa7da13856967988512499def88aeb6e03c8449607540eb712812c16e8996687db325204ab7115bdd74a40a8876e6b8688392afd065461fa69208ea5bb404"
+  },
+  "rev_r2": {
+   "type": "bin",
+   "hex": "0100000002000000026af7a480020001020001e8000201000180224d66d151e6d6370fc51e04b7f2e026e724bdbda577c1858b2a65495a217f037e33142a3b1cad0a4c0242b5cdea8798052dde949afc960ee05cc4c7e6a6c206"
+  },
+  "rev_r1_alt": {
+   "type": "bin",
+   "hex": "0100000002000000016a961580020001010001000002010001c005a4bf7a9977d442a48b10328f06283379647c1b6a5c487131e54a1d2031759b3bfb638974dc43d703a615b48282b2afc83f2db191bb6a5e157ab4d71a3fa50a"
+  },
+  "rev_by_compromised": {
+   "type": "bin",
+   "hex": "0100000001000000046b0e0e0001000101000100891ed05f3a9a9d771511c38e3a9231f562105f625fb3d1aec07b8d93241df942ff7f399f79cb5702c90675a58a70a55aa1a293644cd093319b82cdaa7260160f"
+  },
+  "rev_late_window": {
+   "type": "bin",
+   "hex": "0100000001000000076aa1f3000100010100018034225bcd44f180dad4af58240e89a06ef32d58502d4eb996b98abfa5dc9790883466458642cf00d1ce2f20b3417641fa772763c1ea667479dd6b99c80e3a7c0b"
+  },
+  "rev_r2_flipped": {
+   "type": "bin",
+   "hex": "0100000002000000026af7a480020001020001e8010201000180224d66d151e6d6370fc51e04b7f2e026e724bdbda577c1858b2a65495a217f037e33142a3b1cad0a4c0242b5cdea8798052dde949afc960ee05cc4c7e6a6c206"
+  },
+  "rev_r2_cut": {
+   "type": "bin",
+   "hex": "0100000002000000026af7a480020001020001e8000201000180224d66d151e6d6370fc51e04b7f2e026e724bdbda577c1858b2a65495a217f037e33"
+  }
+ },
+ "stores": {
+  "current": [
+   {
+    "op": "keys",
+    "file": "keys_v2",
+    "expect": "ok"
+   },
+   {
+    "op": "batch",
+    "file": "batch_b1",
+    "expect": "ok"
+   },
+   {
+    "op": "batch",
+    "file": "batch_b2",
+    "expect": "ok"
+   },
+   {
+    "op": "batch",
+    "file": "batch_b5",
+    "expect": "ok"
+   },
+   {
+    "op": "revlist",
+    "file": "rev_r2",
+    "expect": "ok"
+   }
+  ],
+  "keys_only": [
+   {
+    "op": "keys",
+    "file": "keys_v2",
+    "expect": "ok"
+   }
+  ],
+  "empty": [],
+  "old_phone": [
+   {
+    "op": "keys",
+    "file": "keys_v1",
+    "expect": "ok"
+   },
+   {
+    "op": "batch",
+    "file": "batch_b1",
+    "expect": "ok"
+   }
+  ],
+  "no_b2": [
+   {
+    "op": "keys",
+    "file": "keys_v2",
+    "expect": "ok"
+   },
+   {
+    "op": "batch",
+    "file": "batch_b1",
+    "expect": "ok"
+   }
+  ]
+ },
+ "payload_attacks": [
+  {
+   "id": "control-valid-old-key",
+   "title": "Control: genuine certificate, first signing key",
+   "description": "A certificate signed by the retired key.",
+   "store": "current",
+   "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "VALID",
+    "roll": "KV21CS0000"
+   }
+  },
+  {
+   "id": "control-valid-new-key",
+   "title": "Control: genuine certificate, rotated key",
+   "description": "A certificate signed by the current key.",
+   "store": "current",
+   "payload_hex": "010000000200020007104d6f68616d6d656420497266616e20530a4b563232435330303037010107eacb3739ca3ef68cac1f8f54687c20de60ed224d7f11b8ad44267f78ec99f81604c44735ce91044e15065fb911283b80660449767aa524127923a0fcbb58dfda08053abcf43b1a3dcc921571a47d0f1fdaa1d5228fb8f0ed5c2badbc3f4e07ee9bd538e3c556118fb7ff002e14a467318ad33638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "VALID",
+    "roll": "KV22CS0007"
+   }
+  },
+  {
+   "id": "control-revoked",
+   "title": "Control: genuine but revoked",
+   "description": "Revoked in the current list.",
+   "store": "current",
+   "payload_hex": "0100000001000100030e446976796120526167686176616e0a4b563231435330303033010107e9dbb60d7f10ac85c5adcee07b0af08967e983fe58dfd1512482be62834b81dca81bec6b7c5751fa5f6ac5bf1f240255c2f090dbeff0f26f19a980ebd877573d0a052b8730d8a37202da6a2402c14cef7e816322b01294a914b31533ed573d45050945985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "REVOKED",
+    "roll": "KV21CS0003"
+   }
+  },
+  {
+   "id": "changed-name-same-length",
+   "title": "Changed name, same length",
+   "description": "One letter of the name edited directly in the QR bytes.",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5365727961205072616b6173680a4b563231435330303034010107e9f826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "changed-name-longer",
+   "title": "Changed name, different length",
+   "description": "Name re-encoded as a longer name; original signature and proof kept.",
+   "store": "current",
+   "payload_hex": "010000000100010004125375727961205072616b61736820497965720a4b563231435330303034010107e9f826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "changed-roll",
+   "title": "Changed roll number",
+   "description": "Roll number swapped for another student's.",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5375727961205072616b6173680a4b563231435330303031010107e9f826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "changed-year",
+   "title": "Changed graduation year",
+   "description": "Year changed from 2025 to 2026.",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5375727961205072616b6173680a4b563231435330303034010107eaf826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "changed-department",
+   "title": "Changed department",
+   "description": "Department code changed to ECE.",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5375727961205072616b6173680a4b563231435330303034010207e9f826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "swapped-qr",
+   "title": "Swapped QR (someone else's genuine code on your paper)",
+   "description": "A genuine QR from student 4 printed on a certificate that shows another name. The code is real, so it verifies; the verifier shows the name inside the code (student 4's), so a human comparing it with the person in front of them catches the swap. This is the limit of any signed-document scheme.",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5375727961205072616b6173680a4b563231435330303034010107e9f826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "VALID",
+    "roll": "KV21CS0004"
+   }
+  },
+  {
+   "id": "swapped-signature",
+   "title": "Signature from another certificate",
+   "description": "Student 4's data with student 5's signature.",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5375727961205072616b6173680a4b563231435330303034010107e9ec433a5cbd8b4f1224f9a85436cb90169245b05847f1bce45db218dd135ce11d1c788d9945a84754d53c2603804116953bc1abb4a95053a964070e0a9765f70205d0ac4f8357f1e3a51a869a40f74932059d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "swapped-proof",
+   "title": "Proof from another certificate",
+   "description": "Student 4's data and signature with student 6's proof (same depth).",
+   "store": "current",
+   "payload_hex": "0100000001000100040d5375727961205072616b6173680a4b563231435330303034010107e9f826daf8d8113cea07dc6519653af00b6bf09f11e758b8f30da93ce98d11e8fa228a376089d330b2a80b8411abbbd7b6df774236ea920b0d1c1615111cadd90c05d25da48ccae0f5d9b378cac7d64ec36ea352e47d9a3e1ddebb87ba724bdc7a165fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "ROOT_MISMATCH"
+   }
+  },
+  {
+   "id": "replayed-draft-root",
+   "title": "Replayed old root (unpublished draft of a batch)",
+   "description": "A genuine certificate from a draft of batch 5 that the college never published: valid signature and a valid proof, but to a root that is not the published one.",
+   "store": "current",
+   "payload_hex": "0100000002000500011144726166742053747564656e742054776f0a4b563232454330303031010107ea4bb1943daaadd6420733010cb19153a57e8317f3608ee6bb7e23c3929babd51b6a4d5ddb5a9a02a19251a34d826badf7c1f9735e385af4b48eb7e31f96cb820804ce91c9502f132f91e3688b23faba54742b23fcc6fc36e5c30069244ba27ad8f1d2b302d6814d43dafe03c6f02b8e4a8194f237f80b7aa236a3fcb4a7b65ad567",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "ROOT_MISMATCH"
+   }
+  },
+  {
+   "id": "forged-attacker-key",
+   "title": "Forged: signed with the attacker's own key",
+   "description": "Attacker builds a complete batch (certificate, tree, proof) claiming key 2 but signs with their own key.",
+   "store": "current",
+   "payload_hex": "0100000002000200030e446976796120526167686176616e0a4b563232435330303033010107eabed622d2a7c6c7d2fffaf7108e91371520db648c47ea9f3d64e7db9255d7b0c617d710b5e6d7ae881ed77799031a637f931dcb403a4bc09603724578e145210205e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "forged-unknown-key-id",
+   "title": "Forged: key id the college never published",
+   "description": "Certificate claims key 9.",
+   "store": "current",
+   "payload_hex": "0100000009000200030e446976796120526167686176616e0a4b563232435330303033010107eafab3e05ae80e61650f754db1a530f8cbb25b0721db9fc56ec8cba2e08bb242132df9110bf01a256e190028e1a994d8941b576cf2d00fa1341665b31060b5b6010523169a33c1483f50b6561b01f8cc34d58c2e864e1a298f41f3820afd5f8c40e80ad9939ef9f9e2256b004863854eb5ee0bc847076745445888a91a741590255dd1b3209dd135f32c72cd7753a1a11e83",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "UNKNOWN_KEY"
+   }
+  },
+  {
+   "id": "forged-random-signature",
+   "title": "Forged: random signature",
+   "description": "64 random bytes in place of the signature.",
+   "store": "current",
+   "payload_hex": "0100000002000200030e446976796120526167686176616e0a4b563232435330303033010107eaf5b165224a58b791df6af1d8303e61cdc4bb86c3d1c427103c344c4189eb2f1e7bd5d47e446fcec2a3d811736110e5781bcccea696762e6116c6e9c92d99bf3505e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "forged-zero-signature",
+   "title": "Forged: all-zero signature",
+   "description": "64 zero bytes.",
+   "store": "current",
+   "payload_hex": "0100000002000200030e446976796120526167686176616e0a4b563232435330303033010107ea0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "malleated-signature",
+   "title": "Forged: malleated signature (S + L)",
+   "description": "The classic second encoding of a valid Ed25519 signature; rejected by an explicit S < L check.",
+   "store": "current",
+   "payload_hex": "0100000002000200030e446976796120526167686176616e0a4b563232435330303033010107ea1baa636ff900a3911b8e103595961c6dae098e8d6021d7a9234e6b4ca2ea115c9ecee39f5d87874c0ee5f4dd04b260bdcb2bb01103cf4d3676b8eae516383a1205e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "signed-without-domain",
+   "title": "Cross-protocol: key signed the bare hash",
+   "description": "If the issuer's key were ever tricked into signing SHA-256(certificate) with no role prefix, that signature must still not verify (domain separation).",
+   "store": "current",
+   "payload_hex": "0100000002000200030e446976796120526167686176616e0a4b563232435330303033010107ea25bb7009bf4b3c091d463a3d6bd6c5a0aa8f68af6de2051f68824942fb6c3056f8ce7a30915502a90744bafe77d31a1636cd88192107c4e57f81aa061ee03b0d05e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "batch-signature-as-certificate-signature",
+   "title": "Cross-protocol: batch manifest signature reused",
+   "description": "The real signature from a batch manifest (domain 'batch') pasted in as a certificate signature.",
+   "store": "current",
+   "payload_hex": "0100000002000200030e446976796120526167686176616e0a4b563232435330303033010107ea1edad336b7c8a7faa4985b1c60d9079c75989c51353b3344d5f06b9ce33f9d1fd1cb61454f0eed15312f12ace9346b6062d6429b3549fce4b32bf530f5460d0d05e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "truncated-proof-drop-last",
+   "title": "Truncated proof (last element dropped)",
+   "description": "Last sibling hash removed and depth byte reduced.",
+   "store": "current",
+   "payload_hex": "0100000002000200090e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0904273a512c1c7517cd5b88424508a7b3598a5dc9bee6eb2271976c4795da2c81b8ff833d9325592e5d55cd04fdd5c7d2c25c519fe0bc6ce5e07815a114f62186e1",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_PROOF"
+   }
+  },
+  {
+   "id": "truncated-bytes",
+   "title": "Truncated QR data",
+   "description": "The payload cut off in the middle of the proof.",
+   "store": "current",
+   "payload_hex": "0100000002000200090e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0905273a512c1c7517cd5b88424508a7b3598a5dc9bee6eb2271976c4795da2c81b8ff833d9325592e5d55cd04fdd5c7d2c25c519fe0bc6ce5e07815a114",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "MALFORMED"
+   }
+  },
+  {
+   "id": "extended-proof",
+   "title": "Extended proof",
+   "description": "An extra 16 bytes appended to the proof.",
+   "store": "current",
+   "payload_hex": "0100000002000200090e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0906273a512c1c7517cd5b88424508a7b3598a5dc9bee6eb2271976c4795da2c81b8ff833d9325592e5d55cd04fdd5c7d2c25c519fe0bc6ce5e07815a114f62186e1d7a25446012941f499ef48b59644ab8100000000000000000000000000000000",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_PROOF"
+   }
+  },
+  {
+   "id": "empty-proof",
+   "title": "Empty proof in a 20-certificate batch",
+   "description": "Depth byte 0.",
+   "store": "current",
+   "payload_hex": "0100000002000200090e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0900",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_PROOF"
+   }
+  },
+  {
+   "id": "wrong-leaf-index",
+   "title": "Wrong leaf index",
+   "description": "Header index changed to another position whose proof has the same length.",
+   "store": "current",
+   "payload_hex": "01000000020002000a0e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0905273a512c1c7517cd5b88424508a7b3598a5dc9bee6eb2271976c4795da2c81b8ff833d9325592e5d55cd04fdd5c7d2c25c519fe0bc6ce5e07815a114f62186e1d7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "ROOT_MISMATCH"
+   }
+  },
+  {
+   "id": "leaf-index-out-of-range",
+   "title": "Leaf index beyond the batch",
+   "description": "Index 25 in a 20-certificate batch.",
+   "store": "current",
+   "payload_hex": "0100000002000200190e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0905273a512c1c7517cd5b88424508a7b3598a5dc9bee6eb2271976c4795da2c81b8ff833d9325592e5d55cd04fdd5c7d2c25c519fe0bc6ce5e07815a114f62186e1d7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_PROOF"
+   }
+  },
+  {
+   "id": "proof-bit-flip",
+   "title": "One flipped bit in a proof hash",
+   "description": "A single bit changed in the first proof element.",
+   "store": "current",
+   "payload_hex": "0100000002000200090e446976796120526167686176616e0a4b563232435330303039010107ea47d2f00a70878a7e270b050f3ef05c9010390ac6efb105954540ab0415fe3fade921169a508767645f22ae5f1bbd144f906d8a4d43055494d314d13b327f9d0905263a512c1c7517cd5b88424508a7b3598a5dc9bee6eb2271976c4795da2c81b8ff833d9325592e5d55cd04fdd5c7d2c25c519fe0bc6ce5e07815a114f62186e1d7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "ROOT_MISMATCH"
+   }
+  },
+  {
+   "id": "moved-to-other-batch-other-key",
+   "title": "Certificate relabelled into another batch (different key)",
+   "description": "Batch 1's certificate relabelled as batch 2, which belongs to key 2.",
+   "store": "current",
+   "payload_hex": "0100000001000200030e446976796120526167686176616e0a4b563231435330303033010107e9dbb60d7f10ac85c5adcee07b0af08967e983fe58dfd1512482be62834b81dca81bec6b7c5751fa5f6ac5bf1f240255c2f090dbeff0f26f19a980ebd877573d0a052b8730d8a37202da6a2402c14cef7e816322b01294a914b31533ed573d45050945985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "KEY_MISMATCH"
+   }
+  },
+  {
+   "id": "moved-to-other-batch-same-key",
+   "title": "Certificate relabelled into another batch (same key)",
+   "description": "Batch 2's certificate relabelled as batch 5, also key 2: the signed bytes changed, so the signature fails.",
+   "store": "current",
+   "payload_hex": "0100000002000500030e446976796120526167686176616e0a4b563232435330303033010107ea1baa636ff900a3911b8e103595961c6dae098e8d6021d7a9234e6b4ca2ea115cb1faed42432475f43748fd3a26b881a8cb2bb01103cf4d3676b8eae516383a0205e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "BAD_SIGNATURE"
+   }
+  },
+  {
+   "id": "key-substitution",
+   "title": "Key id swapped in the header",
+   "description": "Batch 2's certificate relabelled as key 1.",
+   "store": "current",
+   "payload_hex": "0100000001000200030e446976796120526167686176616e0a4b563232435330303033010107ea1baa636ff900a3911b8e103595961c6dae098e8d6021d7a9234e6b4ca2ea115cb1faed42432475f43748fd3a26b881a8cb2bb01103cf4d3676b8eae516383a0205e3ae1788404affcdd6087f18b41aa622241e07cfa3d90a8e3be86f41b419d3c223ffeafa14188218f6b9c6d186cce68b3638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "KEY_MISMATCH"
+   }
+  },
+  {
+   "id": "garbage-empty",
+   "title": "Empty QR",
+   "description": "No bytes.",
+   "store": "current",
+   "payload_hex": "",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "MALFORMED"
+   }
+  },
+  {
+   "id": "garbage-url",
+   "title": "A URL QR code",
+   "description": "Some other QR code entirely.",
+   "store": "current",
+   "payload_hex": "68747470733a2f2f6578616d706c652e636f6d2f7665726966793f69643d313233",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "MALFORMED"
+   }
+  },
+  {
+   "id": "garbage-random",
+   "title": "Random bytes",
+   "description": "400 random bytes.",
+   "store": "current",
+   "payload_hex": "73a9bef499bbf4dc7bd2a4f2c8af5bd99f267a0ed3197217dd2bba1537436e5c2441e3d54410492b788768bcff2218cf8f7373abe8e394daf807e24e58c367402e281f9bddf85336d15b579b74e4250950c9c994752666ae81c78b283592edff935d406e8fdb72a34980be64d347bdcdda5117b919f538dcb77eacfe863e5282fa940bf3eb573f5fc12f4f8b12cd8aefd2f6e1716f7b8780ce6cab44e78db5e6265632094a04fcde45a00607b90c305da0480377e97e8dee32ee8651ab4f62e86fa84861a6c4716c55504ce4330e52e2d0bb9786cde91b2a789b7d8f7f796c2d7895723ce3c6083b30901b064e853d2d35913c531e50702ca299fe22d4489a82b0079e824abc145cf1b9a9ff404b84839eb3aaaccef8548f8a4b8d2eb3f6c3feb21ac1e4764e15724475f8cbdfe0276acebf01bc155e7e86618516e8e20492e89f764cc383d93f5dbce62cca64abee979bc8915afa95a45cdf4721fbca3fe5dbd0233ff63bea1d72b2654329267f76f4326906c135745d660c2114b7a93f14bdd2bf1e76e03ea8a77364c587f38ff93f",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "MALFORMED"
+   }
+  },
+  {
+   "id": "trailing-byte",
+   "title": "Genuine payload plus one byte",
+   "description": "Exact length is enforced.",
+   "store": "current",
+   "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db80700",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "MALFORMED"
+   }
+  },
+  {
+   "id": "unknown-batch",
+   "title": "Certificate from a batch this phone has not downloaded",
+   "description": "Phone has not updated since batch 2 was published.",
+   "store": "no_b2",
+   "payload_hex": "010000000200020007104d6f68616d6d656420497266616e20530a4b563232435330303037010107eacb3739ca3ef68cac1f8f54687c20de60ed224d7f11b8ad44267f78ec99f81604c44735ce91044e15065fb911283b80660449767aa524127923a0fcbb58dfda08053abcf43b1a3dcc921571a47d0f1fdaa1d5228fb8f0ed5c2badbc3f4e07ee9bd538e3c556118fb7ff002e14a467318ad33638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "UNKNOWN_BATCH"
+   }
+  },
+  {
+   "id": "phone-never-updated-after-rotation",
+   "title": "Phone that missed the key rotation",
+   "description": "Phone still has the first key list; the certificate is signed by the second key.",
+   "store": "old_phone",
+   "payload_hex": "010000000200020007104d6f68616d6d656420497266616e20530a4b563232435330303037010107eacb3739ca3ef68cac1f8f54687c20de60ed224d7f11b8ad44267f78ec99f81604c44735ce91044e15065fb911283b80660449767aa524127923a0fcbb58dfda08053abcf43b1a3dcc921571a47d0f1fdaa1d5228fb8f0ed5c2badbc3f4e07ee9bd538e3c556118fb7ff002e14a467318ad33638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "UNKNOWN_KEY"
+   }
+  },
+  {
+   "id": "no-data-at-all",
+   "title": "Phone with no verification data",
+   "description": "Never downloaded anything.",
+   "store": "empty",
+   "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "NO_KEYS"
+   }
+  },
+  {
+   "id": "batch-not-downloaded-but-keys-are",
+   "title": "Keys but no batches",
+   "description": "Key list present, no batch list.",
+   "store": "keys_only",
+   "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+   "expect": {
+    "verdict": "INVALID",
+    "reason": "UNKNOWN_BATCH"
+   }
+  }
+ ],
+ "bundle_attacks": [
+  {
+   "id": "rollback-key-manifest",
+   "title": "Replayed old key list",
+   "description": "After the phone has key list 3, an attacker (or stale host) serves lists 2 and 1.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v3",
+     "expect": "ok"
+    },
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ROLLBACK"
+    },
+    {
+     "op": "keys",
+     "file": "keys_v1",
+     "expect": "ROLLBACK"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "forged-key-manifest",
+   "title": "Key list signed by another root",
+   "description": "A complete, well-formed key list signed by the wrong root key.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_forged",
+     "expect": "BAD_SIGNATURE"
+    }
+   ],
+   "then": [
+    {
+     "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+     "expect": {
+      "verdict": "INVALID",
+      "reason": "NO_KEYS"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tampered-key-manifest",
+   "title": "Key list edited after signing",
+   "description": "Sequence number changed in the signed text.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2_tampered",
+     "expect": "BAD_SIGNATURE"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "key-manifest-conflict",
+   "title": "Two different key lists with the same number",
+   "description": "Both correctly signed by the root; the phone refuses to guess.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "keys",
+     "file": "keys_v2_conflict",
+     "expect": "CONFLICT"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "batch-root-conflict",
+   "title": "A second root for a published batch",
+   "description": "Batch 5 is already known; a different root (even correctly signed) is refused, and draft certificates stay invalid.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b5",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b5_draft",
+     "expect": "CONFLICT"
+    }
+   ],
+   "then": [
+    {
+     "payload_hex": "0100000002000500011144726166742053747564656e742054776f0a4b563232454330303031010107ea4bb1943daaadd6420733010cb19153a57e8317f3608ee6bb7e23c3929babd51b6a4d5ddb5a9a02a19251a34d826badf7c1f9735e385af4b48eb7e31f96cb820804ce91c9502f132f91e3688b23faba54742b23fcc6fc36e5c30069244ba27ad8f1d2b302d6814d43dafe03c6f02b8e4a8194f237f80b7aa236a3fcb4a7b65ad567",
+     "expect": {
+      "verdict": "INVALID",
+      "reason": "ROOT_MISMATCH"
+     }
+    },
+    {
+     "payload_hex": "010000000200050001104d6f68616d6d656420497266616e20530a4b563232454330303031010107eaa7f3362b84fca311330460d67b3fe38c09216cfbbcad75a6559074f5ac7425bd0e43e66926db0affed3dac3b936ba0f8f295b8a6ac91ac43b3719fecca7fcd0b04493139cf75a5f5d86eb556db4e96d18b539cfa345d8b340f84374818838879e6d6d085143206564125aaa54cd9e23ebc315ff06cf2792191b1e7119ad3086980",
+     "expect": {
+      "verdict": "VALID",
+      "roll": "KV22EC0001"
+     }
+    }
+   ]
+  },
+  {
+   "id": "batch-signed-by-attacker",
+   "title": "Batch record signed with the wrong key",
+   "description": "Attacker claims key 2 but signs with their own.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_wrongkey",
+     "expect": "BAD_SIGNATURE"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "retired-key-late-batch",
+   "title": "Retired key signs a batch after its end date",
+   "description": "Genuine key 1, but the batch is dated after key 1 retired.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_late",
+     "expect": "KEY_NOT_TRUSTED"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "compromised-key-backdated-batch",
+   "title": "Stolen key backdates a new batch",
+   "description": "Key 1 was withdrawn (list 3). A batch it signs with an old date is refused: only the pinned batches stay trusted.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v3",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b1",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b9",
+     "expect": "KEY_NOT_TRUSTED"
+    }
+   ],
+   "then": [
+    {
+     "payload_hex": "010000000100090000134161727468692056656e6b61746172616d616e0a4b563231585830303030010107eafe195d5e0416fae3a52a72fece3bb7d7ffd446b5be4b11d7be2d6693777b62a9be901439d342eebfdfc99a8eeeea43333ee08c65c5c29cbd8322183d8453e70102205c5bb3578467d65f6de90cdc605f01e415e5992c509d1f0a8716cca80d5b02",
+     "expect": {
+      "verdict": "INVALID",
+      "reason": "UNKNOWN_BATCH"
+     }
+    },
+    {
+     "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+     "expect": {
+      "verdict": "VALID",
+      "roll": "KV21CS0000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "compromise-after-acceptance",
+   "title": "Forged batch already accepted, then the key is withdrawn",
+   "description": "The forged batch was accepted before the withdrawal. Once list 3 arrives its certificates stop verifying; genuine pinned ones keep working.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b1",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b9",
+     "expect": "ok"
+    },
+    {
+     "op": "keys",
+     "file": "keys_v3",
+     "expect": "ok"
+    }
+   ],
+   "then": [
+    {
+     "payload_hex": "010000000100090000134161727468692056656e6b61746172616d616e0a4b563231585830303030010107eafe195d5e0416fae3a52a72fece3bb7d7ffd446b5be4b11d7be2d6693777b62a9be901439d342eebfdfc99a8eeeea43333ee08c65c5c29cbd8322183d8453e70102205c5bb3578467d65f6de90cdc605f01e415e5992c509d1f0a8716cca80d5b02",
+     "expect": {
+      "verdict": "INVALID",
+      "reason": "KEY_NOT_TRUSTED"
+     }
+    },
+    {
+     "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+     "expect": {
+      "verdict": "VALID",
+      "roll": "KV21CS0000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "revocation-rollback",
+   "title": "Revocation list rolled back to un-revoke",
+   "description": "Older list served after a newer one; the revoked certificate stays revoked.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b1",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_r2",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_r1",
+     "expect": "ROLLBACK"
+    }
+   ],
+   "then": [
+    {
+     "payload_hex": "010000000100010005124d65656e616b7368692053756e646172616d0a4b563231435330303035010107e9ec433a5cbd8b4f1224f9a85436cb90169245b05847f1bce45db218dd135ce11d1c788d9945a84754d53c2603804116953bc1abb4a95053a964070e0a9765f702054d98ef1d8be751e9dcb8c1674758478a9d2ca76a9afb2ed0042381dd1657447c5fc8188a20646e5b0cc6c9cfcfbf9a0e66854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+     "expect": {
+      "verdict": "REVOKED",
+      "roll": "KV21CS0005"
+     }
+    }
+   ]
+  },
+  {
+   "id": "revocation-conflict",
+   "title": "Two different revocation lists with the same number",
+   "description": "Same sequence, different contents.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "batch",
+     "file": "batch_b1",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_r1",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_r1_alt",
+     "expect": "CONFLICT"
+    }
+   ],
+   "then": [
+    {
+     "payload_hex": "0100000001000100030e446976796120526167686176616e0a4b563231435330303033010107e9dbb60d7f10ac85c5adcee07b0af08967e983fe58dfd1512482be62834b81dca81bec6b7c5751fa5f6ac5bf1f240255c2f090dbeff0f26f19a980ebd877573d0a052b8730d8a37202da6a2402c14cef7e816322b01294a914b31533ed573d45050945985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+     "expect": {
+      "verdict": "REVOKED",
+      "roll": "KV21CS0003"
+     }
+    },
+    {
+     "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807",
+     "expect": {
+      "verdict": "VALID",
+      "roll": "KV21CS0000"
+     }
+    }
+   ]
+  },
+  {
+   "id": "revocation-tampered",
+   "title": "Revocation list with one bit flipped",
+   "description": "Signature no longer matches.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_r2_flipped",
+     "expect": "BAD_SIGNATURE"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "revocation-truncated",
+   "title": "Revocation list cut short",
+   "description": "Fewer bytes than a signature plus header.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_r2_cut",
+     "expect": "MALFORMED"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "revocation-from-withdrawn-key",
+   "title": "Revocation list signed by a withdrawn key",
+   "description": "The stolen key cannot publish revocations (it could otherwise revoke everyone).",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v3",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_by_compromised",
+     "expect": "BAD_SIGNATURE"
+    }
+   ],
+   "then": []
+  },
+  {
+   "id": "revocation-outside-key-window",
+   "title": "Revocation list signed after its key retired",
+   "description": "Genuine key, wrong time.",
+   "steps": [
+    {
+     "op": "keys",
+     "file": "keys_v2",
+     "expect": "ok"
+    },
+    {
+     "op": "revlist",
+     "file": "rev_late_window",
+     "expect": "KEY_NOT_TRUSTED"
+    }
+   ],
+   "then": []
+  }
+ ],
+ "exhaustive": [
+  {
+   "store": "current",
+   "payload_hex": "010000000100010000134161727468692056656e6b61746172616d616e0a4b563231435330303030010107e9c604b3fa77109b2ff386aa5a7dce489c1340fb3c6967e5b54ccdb51f02c867f1aeef00d53939fe93f425b35cea5033ebd427968d3d13e3a93645d901e8d72a0705c28b914ff9d6c3d767325361189e1df0ab1298f2fa3da2a0dc887d3fa7fce26d45985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807"
+  },
+  {
+   "store": "current",
+   "payload_hex": "010000000200020007104d6f68616d6d656420497266616e20530a4b563232435330303037010107eacb3739ca3ef68cac1f8f54687c20de60ed224d7f11b8ad44267f78ec99f81604c44735ce91044e15065fb911283b80660449767aa524127923a0fcbb58dfda08053abcf43b1a3dcc921571a47d0f1fdaa1d5228fb8f0ed5c2badbc3f4e07ee9bd538e3c556118fb7ff002e14a467318ad33638a0c4b107b626432ae77d63599ebbd7a25446012941f499ef48b59644ab81"
+  },
+  {
+   "store": "current",
+   "payload_hex": "0100000001000100030e446976796120526167686176616e0a4b563231435330303033010107e9dbb60d7f10ac85c5adcee07b0af08967e983fe58dfd1512482be62834b81dca81bec6b7c5751fa5f6ac5bf1f240255c2f090dbeff0f26f19a980ebd877573d0a052b8730d8a37202da6a2402c14cef7e816322b01294a914b31533ed573d45050945985453ddbb7707c4cc5daef99460b866854f7a1b80dcbed1b27be84b6ea4fc33b71b8e0db32b53c2e4017ada1db807"
+  }
+ ],
+ "root_pub": "bc7cbcb5636375fa1d82434d466724d92377f53b980695dd49d26d0ce12205a5"
+}

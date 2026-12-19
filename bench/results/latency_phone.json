@@ -1,0 +1,21 @@
+{
+ "kind": "speed",
+ "when": "2026-12-16T07:44:27.623Z",
+ "n": 3000,
+ "batch_size": 10000,
+ "mean_ms_total_over_n": 1.3357000000079473,
+ "mean_ms": 1.3337666666905086,
+ "p50_ms": 1.2999999821186066,
+ "p95_ms": 1.600000023841858,
+ "p99_ms": 2.0999999940395355,
+ "max_ms": 3.100000023841858,
+ "timer_resolution_ms": 0.09999999403953552,
+ "accept_batch_ms_median": 1.199999988079071,
+ "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+ "platform": "Linux armv81",
+ "cores": 8,
+ "memoryGB": 4,
+ "online": true,
+ "secureContext": true,
+ "build": "2026-12-16 07:42 UTC"
+}

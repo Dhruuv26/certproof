@@ -1,0 +1,122 @@
+{
+  "valid": [
+    {
+      "input": {
+        "key_id": 1,
+        "batch_id": 7,
+        "name": "Aarthi Venkataraman",
+        "roll": "KV22CS0417",
+        "degree": 1,
+        "dept": 1,
+        "year": 2026
+      },
+      "normalized": {
+        "name": "Aarthi Venkataraman",
+        "roll": "KV22CS0417"
+      },
+      "canonical_hex": "01000000010007134161727468692056656e6b61746172616d616e0a4b563232435330343137010107ea"
+    },
+    {
+      "input": {
+        "key_id": 1,
+        "batch_id": 7,
+        "name": "  Mohammed   Irfan S ",
+        "roll": "kv22ec0032",
+        "degree": 1,
+        "dept": 2,
+        "year": 2026
+      },
+      "normalized": {
+        "name": "Mohammed Irfan S",
+        "roll": "KV22EC0032"
+      },
+      "canonical_hex": "01000000010007104d6f68616d6d656420497266616e20530a4b563232454330303332010207ea"
+    },
+    {
+      "input": {
+        "key_id": 2,
+        "batch_id": 8,
+        "name": "José D'Souza",
+        "roll": "KV21ME0108",
+        "degree": 1,
+        "dept": 4,
+        "year": 2025
+      },
+      "normalized": {
+        "name": "José D'Souza",
+        "roll": "KV21ME0108"
+      },
+      "canonical_hex": "010000000200080d4a6f73c3a9204427536f757a610a4b5632314d4530313038010407e9"
+    },
+    {
+      "input": {
+        "key_id": 2,
+        "batch_id": 8,
+        "name": "அருண் குமார்",
+        "roll": "KV22CE0005",
+        "degree": 1,
+        "dept": 5,
+        "year": 2026
+      },
+      "normalized": {
+        "name": "அருண் குமார்",
+        "roll": "KV22CE0005"
+      },
+      "canonical_hex": "0100000002000822e0ae85e0aeb0e0af81e0aea3e0af8d20e0ae95e0af81e0aeaee0aebee0aeb0e0af8d0a4b563232434530303035010507ea"
+    }
+  ],
+  "invalid_inputs": [
+    {
+      "key_id": 1,
+      "batch_id": 7,
+      "name": "",
+      "roll": "KV22CS0001",
+      "degree": 1,
+      "dept": 1,
+      "year": 2026
+    },
+    {
+      "key_id": 1,
+      "batch_id": 7,
+      "name": "A​B",
+      "roll": "KV22CS0001",
+      "degree": 1,
+      "dept": 1,
+      "year": 2026
+    },
+    {
+      "key_id": 1,
+      "batch_id": 7,
+      "name": "D’Souza",
+      "roll": "KV22CS0001",
+      "degree": 1,
+      "dept": 1,
+      "year": 2026
+    },
+    {
+      "key_id": 1,
+      "batch_id": 7,
+      "name": "Asha",
+      "roll": "KV22CS00ß1",
+      "degree": 1,
+      "dept": 1,
+      "year": 2026
+    },
+    {
+      "key_id": 1,
+      "batch_id": 7,
+      "name": "Asha",
+      "roll": "KV22CS0001",
+      "degree": 1,
+      "dept": 1,
+      "year": 1999
+    }
+  ],
+  "invalid_canonical_bytes": {
+    "truncated": "01000000010007134161727468692056656e6b61746172616d616e0a4b563232435330343137010107",
+    "trailing_byte": "01000000010007134161727468692056656e6b61746172616d616e0a4b563232435330343137010107ea00",
+    "wrong_version": "02000000010007134161727468692056656e6b61746172616d616e0a4b563232435330343137010107ea",
+    "nonminimal_varint": "0100000001000793004161727468692056656e6b61746172616d616e0a4b563232435330343137010107ea",
+    "nfd_name": "01000000010007064a6f7365cc810a4b563232435330303031010107ea"
+  }
+}
