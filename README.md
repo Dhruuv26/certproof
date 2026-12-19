@@ -101,7 +101,7 @@ Writes `docs/REPRODUCTION.md`. Deterministic outputs must match the committed fi
 See `docs/THREAT_MODEL.md` for the full list.
 
 ## License
-None. All rights reserved by the author: this is a final-year academic project and no permission to copy or reuse the code is granted.
+None. All rights reserved by the author: this is a academic project and no permission to copy or reuse the code is granted.
 
 ## Credits
 Fonts (SIL OFL): Newsreader, IBM Plex Sans, IBM Plex Mono. Libraries: `@noble/ed25519`, `@noble/hashes`, jsQR, PyNaCl, reportlab, segno, FastAPI.
